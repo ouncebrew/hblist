@@ -22,6 +22,7 @@ hero:
 | FTPD Plugin                | [Yes](https://github.com/NerdsMcGee/kaihen-ftpd-plugin)                    | GitHub   | Tools         | NerdsMcGee                   | Plugin |
 | Checkpoint                 | [Yes](https://github.com/wowilookgood/Checkpoint)                          | GitHub   | Tools         | wowilookgood, FlagBrew       | Application |
 | PKSM                       | [Yes](https://github.com/wowilookgood/PKSM)                                | GitHub   | Tools         | wowilookgood, FlagBrew       | Application |
+| PKForge Console            | [Yes](https://github.com/silver115/PKForge-Switch2)                        | GitHub   | Tools         | silver115, sofianeelhor      | Application |
 | NXGallery                  | [Yes](https://github.com/wowilookgood/NXGallery)                           | GitHub   | Tools         | wowilookgood, iUltimateLP    | Application |
 | blacklist-tool             | [Yes](https://github.com/s8n/blacklist-tool)                               | GitHub   | Tools         | ave                          | Application |
 | Donkey Kong Country 2      | [Yes](https://github.com/souldbminerr/DKC2Recomp-NX)                       | GitHub   | Games         | Souldbminer, elliottate      | Application |
