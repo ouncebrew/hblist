@@ -45,3 +45,5 @@ hero:
 | KaiTube                    | [Yes](https://github.com/Sank-kab/KaiTube)                                 | GitHub   | Streaming     | Sank-kab                     | Application |
 | Super Smash Bros. Melee | [Yes](https://github.com/Prlxd/melee-switch2-port) | GitHub | Games | Prlxd | Application |
 | KaiPlayer                  | [Yes](https://github.com/mizuiroame/kaiplayer)                             | GitHub   | Media         | Mizuiro                      | Application |
+| hbmenu grid                | [Yes](https://github.com/theOcarinaGuy/hbmenu-grid)                        | GitHub   | Customization | TheOcarinaGuy                | Application |
+| Hozon                      | [Yes](https://github.com/theOcarinaGuy/hozon-switch2)                      | GitHub   | Tools         | TheOcarinaGuy                | Application |
